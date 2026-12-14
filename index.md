@@ -35,7 +35,7 @@ Versal works offline after you install it. The Bible text is stored on your devi
 
 ## 2. Journal, sermon notes and prayers
 
-**Starting a note.** Tap + on the Journal tab and choose **Sermon note** or **Mood journal**, or use the + on Today, which also starts a prayer request. Prayer requests have their own tab.
+**Starting a note.** Tap + on the Journal tab and choose **Sermon note** or **Mood journal**, or use the + on Today, which also starts a prayer request. Prayer requests have their own tab. You can also touch and hold the Versal icon on your Home Screen and choose **New Sermon Note**, **New Mood Journal** or **New Prayer Request**.
 
 **Sermon notes.** Give the sermon a title, add its texts with **Add texts**, then write your notes. You can link several passages at once, such as "John 3:16; Rom 8:28". Your screen stays awake while a sermon note is open.
 
@@ -44,6 +44,8 @@ Versal works offline after you install it. The Bible text is stored on your devi
 **Bible references.** Type a reference such as John 3:16 or Jn3:16 and it is underlined. Tap it when you are not typing to read the passage. While typing, put the cursor in it and tap the book button on the bar.
 
 **Tables.** Tap the table button on the bar to add a table where the cursor is. Use the ⋯ menu on the table to add or remove rows and columns, turn on a header row, or delete the table.
+
+**Sharing a note.** Open the note and tap the share button at the top. **Share as text** sends the note as plain text that anyone can read. **Send to a Versal user** sends a link: the person opens it to read the note on a web page, and if they have Versal on their iPhone they can tap **Open in Versal**, then **Save to Journal** to keep a copy. A mood journal's mood is never shared. Very long notes can only be shared as text.
 
 **Drafts.** If Versal closes or your phone locks before you save, what you wrote is kept as a draft on this iPhone. Open the note or prayer again and it comes back under a **Draft** banner. Save it to keep it, or tap **Discard draft**. Drafts stay on this iPhone and do not sync.
 
