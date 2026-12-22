@@ -13,7 +13,7 @@ title: Versal Support
 
 # Versal Support
 
-**Effective date:** December 14, 2026
+**Effective date:** December 22, 2026
 
 **Developer:** Emmanuel Omokagbo
 
@@ -25,13 +25,15 @@ Versal is a Bible verse app. You pick how you feel, and it suggests verses to re
 
 - Email **emmanuel.omokagbo@gmail.com** for help, bug reports, feedback or privacy requests.
 - Versal is free. There is no subscription, no account and no sign-in.
-- Your content stays on your device and in your own iCloud. I cannot see it, so I cannot recover it for you. See the [Privacy Policy](https://omokagbo.github.io/versal-policy/).
+- Your content stays on your device and in your own iCloud (iPhone) or Google account backup (Android). I cannot see it, so I cannot recover it for you. See the [Privacy Policy](https://omokagbo.github.io/versal-policy/).
 
 ## 1. Getting started
 
 Open Versal, choose how you feel, and it suggests a verse. You can change the Bible translation, text size and reading voice in Settings.
 
 Versal works offline after you install it. The Bible text is stored on your device, so you do not need an internet connection to read.
+
+Versal is on the App Store for iPhone. The Android app is coming to Google Play. Sections that mention Android describe that app. The rest describe the iPhone app.
 
 ## 2. Journal, sermon notes and prayers
 
@@ -55,6 +57,8 @@ Versal works offline after you install it. The Bible text is stored on your devi
 
 - Check that reminders are on in Versal: Settings → Daily verse reminder.
 - Check that notifications are allowed in iOS Settings → Notifications → Versal.
+- On Android, check that notifications are allowed in Settings → Apps → Versal → Notifications.
+- Reminders and messages from me use the same notification permission.
 - Reminders are scheduled on your device and do not depend on an internet connection.
 
 ## 4. iCloud sync
@@ -67,11 +71,16 @@ Versal syncs your verses, collections, check-ins, journal entries, prayer reques
 
 If your data does not appear on a second device, wait a few minutes with both devices online, then open Versal on each one.
 
+### On Android
+
+- **Google backup.** Versal's data is included in the Android backup to your Google account when "Back up my data to Google" is on in Settings. The switch is on by default. Google decides when its backup runs, so a very recent change may not be in it yet.
+- **Nearby sync.** To bring two of your phones up to date, open Settings → Sync with a nearby phone on both phones, with Versal open on each. Check that both show the same code, and confirm it on each phone. Nearby sync needs the nearby-devices permission, and location on Android 8 to 11. Keep both phones close together until the sync finishes. If it stops, nothing changes, so try again.
+
 ## 5. Your data
 
-- **Export.** Settings → Your data → Export my data creates a JSON or text file with your journal, prayer requests, favorites and collections. Keep the file somewhere safe. It is the only copy outside your device and iCloud.
+- **Export.** Settings → Your data → Export my data creates a JSON or text file (on Android, you choose where the file is saved) with your journal, prayer requests, favorites and collections. Keep the file somewhere safe. It is the only copy outside your device and iCloud.
 - **Delete.** Settings → Your data → Delete all my data removes Versal's data from your device and from your private iCloud. This cannot be undone. Export first if you want a copy.
-- **Reinstalling.** If sync was off, your data lives only on this iPhone. Export before you delete the app.
+- **Reinstalling.** If sync was off, your data lives only on this iPhone. Export before you delete the app. On Android, export first too if Google backup is off. Deleting all data also replaces the Google backup, but Google's copy is only replaced the next time Android backs up, so a reinstall before then can still restore the old copy.
 
 ## 6. Bible translations
 
@@ -92,7 +101,7 @@ If you are in danger or thinking about harming yourself, contact your local emer
 Email **emmanuel.omokagbo@gmail.com** with:
 
 - A short description of what happened and what you expected.
-- Your iPhone model and iOS version.
+- Your phone model and its iOS or Android version.
 - The Versal version, if you can find it.
 - A screenshot, if it helps.
 
