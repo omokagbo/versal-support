@@ -17,13 +17,15 @@ title: Versal Support
 
 **Developer:** Emmanuel Omokagbo
 
-**Contact:** emmanuel.omokagbo@gmail.com
+**Contact:** hello@emmanuelomokagbo.com
 
 Versal is a Bible verse app. You pick how you feel, and it suggests verses to read, save, journal about and share. This page answers common questions and explains how to reach me.
 
+<p class="quick-actions"><strong>Quick actions:</strong> <a href="mailto:hello@emmanuelomokagbo.com?subject=Versal%20help">Get help</a> · <a href="#8-report-a-problem">Report a problem</a> · <a href="#9-feedback-and-feature-requests">Send feedback</a> · <a href="#2-journal-sermon-notes-and-prayers">Journal and sermon notes</a> · <a href="#4-icloud-sync">Sync and backup</a></p>
+
 ## The short version
 
-- Email **emmanuel.omokagbo@gmail.com** for help, bug reports, feedback or privacy requests.
+- Email **hello@emmanuelomokagbo.com** for help, bug reports, feedback or privacy requests.
 - Versal is free. There is no subscription, no account and no sign-in.
 - Your content stays on your device and in your own iCloud (iPhone) or Google account backup (Android). I cannot see it, so I cannot recover it for you. See the [Privacy Policy](https://omokagbo.github.io/versal-policy/).
 
@@ -98,7 +100,7 @@ If you are in danger or thinking about harming yourself, contact your local emer
 
 ## 8. Report a problem
 
-Email **emmanuel.omokagbo@gmail.com** with:
+Email **hello@emmanuelomokagbo.com** with:
 
 - A short description of what happened and what you expected.
 - Your phone model and its iOS or Android version.
@@ -113,8 +115,8 @@ Versal is a small app, and feedback shapes what I build next. Email me with idea
 
 ## 10. Privacy and legal requests
 
-For questions about your personal data, or to ask for a copy or deletion of information I hold, email **emmanuel.omokagbo@gmail.com**. For the full terms that apply to the app, see the [Terms & Conditions](https://omokagbo.github.io/versal-terms/) and the [Privacy Policy](https://omokagbo.github.io/versal-policy/).
+For questions about your personal data, or to ask for a copy or deletion of information I hold, email **hello@emmanuelomokagbo.com**. For the full terms that apply to the app, see the [Terms & Conditions](https://omokagbo.github.io/versal-terms/) and the [Privacy Policy](https://omokagbo.github.io/versal-policy/).
 
 ## 11. Contact
 
-For anything not covered here, email **emmanuel.omokagbo@gmail.com**.
+For anything not covered here, email **hello@emmanuelomokagbo.com**.
