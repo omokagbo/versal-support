@@ -39,9 +39,9 @@ Versal is on the App Store for iPhone. The Android app is coming to Google Play.
 
 ## 2. Journal, sermon notes and prayers
 
-**Starting a note.** Tap + on the Journal tab and choose **Sermon note** or **Mood journal**, or use the + on Today, which also starts a prayer request. Prayer requests have their own tab. You can also touch and hold the Versal icon on your Home Screen and choose **New Sermon Note**, **New Mood Journal** or **New Prayer Request**.
+**Starting a note.** Tap + on the **Sermons** tab for a sermon note. On the **Journal** tab, choose **Journal** or **Prayers** at the top, then tap + to add a mood journal or a prayer request. The + on Today starts any of the three. You can also touch and hold the Versal icon on your Home Screen and choose **New Sermon Note**, **New Mood Journal** or **New Prayer Request**.
 
-**Sermon notes.** Give the sermon a title, add the preacher and church if you like, add its texts with **Add texts**, then write your notes. Search a preacher's name on the Journal tab to find all their sermons. You can link several passages at once, such as "John 3:16; Rom 8:28". Your screen stays awake while a sermon note is open.
+**Sermon notes.** Give the sermon a title, add the preacher and church if you like, add its texts with **Add texts**, then write your notes. To see all of one preacher's sermons, or all from one church, tap the filter button at the top of the Sermons tab. You can link several passages at once, such as "John 3:16; Rom 8:28". Your screen stays awake while a sermon note is open.
 
 **Formatting.** Tap the notes to type. The bar above the keyboard has bold, italic, underline and highlight, the **Aa** menu for headings, lists and quotes, and the table button. If the bar shows a chevron at its edge, swipe it to see more.
 
@@ -49,7 +49,11 @@ Versal is on the App Store for iPhone. The Android app is coming to Google Play.
 
 **Tables.** Tap the table button on the bar to add a table where the cursor is. Use the ⋯ menu on the table to add or remove rows and columns, turn on a header row, or delete the table.
 
-**Sharing a note.** Open the note and tap the share button at the top. **Share as text** sends the note as plain text that anyone can read. **Send to a Versal user** sends a link: the person opens it to read the note on a web page, and if they have Versal on their iPhone they can tap **Open in Versal**, then **Save to Journal** to keep a copy. A mood journal's mood is never shared. Very long notes can only be shared as text.
+**Sharing a note.** Open the note and tap the share button at the top. **Share as text** sends the note as plain text that anyone can read. **Send to a Versal user** sends a link: the person opens it to read the note on a web page, and if they have Versal on their iPhone they can tap **Open in Versal**, then save it to keep a copy. A mood journal's mood is never shared. Very long notes can only be shared as text.
+
+**Locking your notes.** Go to **Settings**, then **Journal lock**, to lock your mood journals and prayers with a PIN, or Face ID or Touch ID. The lock does not cover sermon notes.
+
+**Year in Verses.** From December 25 to January 7, Today shows **Your year in verses** if you have checked in, saved a verse, or added a preacher or church to a sermon note that year. It plays like a story: tap the right side to go on, tap the left side to go back, hold to pause, and swipe down to close. The last page has an image you can share. Your moods are not on it unless you turn on **Show moods on the image**.
 
 **Drafts.** If Versal closes or your phone locks before you save, what you wrote is kept as a draft on this iPhone. Open the note or prayer again and it comes back under a **Draft** banner. Save it to keep it, or tap **Discard draft**. Drafts stay on this iPhone and do not sync.
 
