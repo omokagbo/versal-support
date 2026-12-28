@@ -41,7 +41,7 @@ Versal is on the App Store for iPhone. The Android app is coming to Google Play.
 
 **Starting a note.** Tap + on the Journal tab and choose **Sermon note** or **Mood journal**, or use the + on Today, which also starts a prayer request. Prayer requests have their own tab. You can also touch and hold the Versal icon on your Home Screen and choose **New Sermon Note**, **New Mood Journal** or **New Prayer Request**.
 
-**Sermon notes.** Give the sermon a title, add its texts with **Add texts**, then write your notes. You can link several passages at once, such as "John 3:16; Rom 8:28". Your screen stays awake while a sermon note is open.
+**Sermon notes.** Give the sermon a title, add the preacher and church if you like, add its texts with **Add texts**, then write your notes. Search a preacher's name on the Journal tab to find all their sermons. You can link several passages at once, such as "John 3:16; Rom 8:28". Your screen stays awake while a sermon note is open.
 
 **Formatting.** Tap the notes to type. The bar above the keyboard has bold, italic, underline and highlight, the **Aa** menu for headings, lists and quotes, and the table button. If the bar shows a chevron at its edge, swipe it to see more.
 
