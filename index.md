@@ -53,7 +53,7 @@ Versal is on the App Store for iPhone. The Android app is coming to Google Play.
 
 **Locking your notes.** Go to **Settings**, then **Journal lock**, to lock your mood journals and prayers with a PIN, or Face ID or Touch ID. The lock does not cover sermon notes.
 
-**Year in Verses.** From December 25 to January 7, Today shows **Your year in verses** if you have checked in, saved a verse, or added a preacher or church to a sermon note that year. It plays like a story: tap the right side to go on, tap the left side to go back, hold to pause, and swipe down to close. The last page has an image you can share. Your moods are not on it unless you turn on **Show moods on the image**.
+**Year in Verses.** From December 25 to January 7, Today shows **Your year in verses** if you have checked in, saved a verse, or added a preacher or church to a sermon note that year. It plays like a story: tap the right side to go on, tap the left side to go back, hold to pause, and swipe down to close. The last page has an image you can share. Your moods are not on it unless you turn on **Show moods on the image**, and you can leave out your themes by turning off **Show themes on the image**.
 
 **Drafts.** If Versal closes or your phone locks before you save, what you wrote is kept as a draft on this iPhone. Open the note or prayer again and it comes back under a **Draft** banner. Save it to keep it, or tap **Discard draft**. Drafts stay on this iPhone and do not sync.
 
